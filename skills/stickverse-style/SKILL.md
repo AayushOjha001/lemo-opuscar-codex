@@ -26,6 +26,6 @@ Use this style as soon as the user names it. Build a new story, cast, setting, a
 
 Use the [Lemo-Opuscar workflow](../lemo-opuscar/SKILL.md) for treatment, rendering, and delivery. Use the [Windows production commands](../lemo-opuscar/references/windows.md) when rendering on Windows. Keep project files and renders in the user's film project folder.
 
-If available, use `C:/Plugin/titanic-stickman/out/Final.mp4` as a local visual and pacing reference. Useful moments include the layered bridge with a white-capped captain, the flooding cutaway, the silent crowd bubble, and the animated safety card. Apply those techniques to the new topic with original shots and dialogue. The directions above are sufficient if the reference is unavailable.
+If the user supplies a style reference, use it to study layering, cuts, reactions, and visual pacing. Apply those techniques to the new topic with original shots and dialogue.
 
 Before delivery, inspect the opening, an explanatory shot, any bubbles or factual cards, and the ending at phone size. Verify portrait dimensions and audio with ffprobe, then review playback across bubble entrances and the final narration line.

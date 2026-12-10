@@ -1,12 +1,12 @@
 {
   "name": "lemo-opuscar",
-  "version": "1.0.1",
-  "description": "Direct and render code-made films with the local Lemo-Opuscar style library.",
+  "version": "1.0.2",
+  "description": "Direct and render films with Lemo-Opuscar, Pastelboard, and StickVerse Style.",
   "skills": "./skills/",
   "requires_local_executor": true,
   "interface": {
     "displayName": "Lemo-Opuscar",
-    "shortDescription": "Create short films in 99 code-rendered styles",
+    "shortDescription": "Create films with Lemo-Opuscar, Pastelboard, and StickVerse Style",
     "category": "Design"
   }
 }

@@ -1,0 +1,12 @@
+{
+  "name": "aayush-animation",
+  "owner": { "name": "AayushOjha001" },
+  "metadata": { "description": "Animation skills for Lemo-Opuscar filmmaking." },
+  "plugins": [
+    {
+      "name": "lemo-opuscar-styles",
+      "source": "./",
+      "description": "Lemo-Opuscar filmmaking with the Pastelboard and StickVerse Style skills."
+    }
+  ]
+}
