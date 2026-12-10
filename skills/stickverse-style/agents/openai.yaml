@@ -1,0 +1,4 @@
+interface:
+  display_name: "StickVerse Style"
+  short_description: "Make layered, expressive stick-figure shorts"
+  default_prompt: "Use $stickverse-style to make a short about my topic."

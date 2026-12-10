@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pastelboard"
+  short_description: "Make layered pastel films with natural pacing"
+  default_prompt: "Use $pastelboard to make an animated film about my topic."
